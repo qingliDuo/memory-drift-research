@@ -14,6 +14,7 @@ AI Agent 的「记忆漂移」与「主题漂移」：7 个开源项目的源码
 - [三、漂移覆盖矩阵](#三漂移覆盖矩阵)
 - [四、选型建议](#四选型建议)
 - [五、来源](#五来源)
+- [六、项目目录索引](#六项目目录索引)
 
 ## 一、总览
 
@@ -148,3 +149,15 @@ AI Agent 的「记忆漂移」与「主题漂移」：7 个开源项目的源码
 8. GitHub · letta-ai/letta-code · 最近推送 2026-12-27 · https://github.com/letta-ai/letta-code
 9. arXiv · Memori LoCoMo benchmark paper (2603.19935) · 2026 · https://arxiv.org/abs/2603.19935
 10. GitHub REST API · 7 个仓库元数据（stars/forks/issues/license/pushed_at）· 快照时间 2026-12-27 · https://api.github.com/repos/
+
+## 六、项目目录索引
+
+轻量索引（只含链接、元数据、上游 LICENSE 原件与要点说明，不复制源码），详见 [projects/README.md](./projects/README.md)。
+
+- [claude-mem](./projects/claude-mem/README.md)
+- [graphiti](./projects/graphiti/README.md)
+- [letta-code](./projects/letta-code/README.md)
+- [memori](./projects/memori/README.md)
+- [compactbench](./projects/compactbench/README.md)
+- [context-guard](./projects/context-guard/README.md)
+- [nautilus-compass](./projects/nautilus-compass/README.md)

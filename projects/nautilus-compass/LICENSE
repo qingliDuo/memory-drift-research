@@ -1,0 +1,57 @@
+Modified MIT License
+(nautilus-compass · the MIT License with additional Terms A1–A3 below)
+
+Copyright (c) 2026 Chunxiao Wang (Yiluo Technology Co., Ltd.)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------
+
+Additional Terms — these apply in addition to the MIT grant above.
+
+A1. Trademark. The grant above does not include any right to use the
+    names "nautilus-compass", "Nautilus", or "Compass", the project logo,
+    or any other trademark or trade name of the copyright holders, except
+    for nominal references reasonably required to describe the origin of
+    an unmodified copy of the Software.
+
+A2. Hosted services. Except under a separate commercial license from the
+    copyright holders, you may not offer the Software, or any derivative
+    of it, as a hosted or managed service that provides the functionality
+    of the Software to third parties once the service has more than 100
+    paying end users in any calendar month. Nothing in this Term restricts
+    self-hosting, internal deployment, personal use, research use, or
+    non-hosted distribution and sublicensing; all such uses remain
+    permitted under the MIT grant above.
+
+A3. Carve-out. The copyright holders, their affiliates, and entities
+    authorized by them in writing are not subject to Term A2.
+
+A4. Clarification of Term A2 scope (recorded 2026-09-15, per copyright
+    holder decision). Term A2's hosted-service cap applies to services
+    providing the Software's memory / retrieval functionality.
+    Independent-verification services (claim recomputation, sealed
+    evidence packs, audit reports and receipts) offered by the copyright
+    holders are a separate commercial line: they are neither restricted
+    by, nor granted through, this file's Terms, and their terms are set
+    in the applicable service agreement.
+
+Historical note: source-code releases of this project made before this
+file's introduction were distributed under the unmodified MIT License,
+and remain so.
